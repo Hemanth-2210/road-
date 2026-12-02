@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road Safety and Awarness</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h1>🚦 Road Safety and Awarness</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#rules">Rules</a>
+            <a href="#tips">Safety Tips</a>
+            <a href="#emergency">Emergency</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <h2>Stay Safe, Save Lives</h2>
+
+        <p>
+            Road safety is everyone's responsibility.
+            Follow traffic rules and make every journey safe.
+        </p>
+
+        <button onclick="showMessage()">Learn More</button>
+    </section>
+
+    <!-- Rules -->
+    <section id="rules">
+        <h2>Important Road Safety Rules</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🚦 Follow Traffic Signals</h3>
+                <p>
+                    Always obey red, yellow and green traffic signals.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🪖 Wear a Helmet</h3>
+                <p>
+                    Two-wheeler riders should always wear a proper helmet.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🔒 Wear Seat Belt</h3>
+                <p>
+                    Always wear a seat belt while travelling in a car.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>📵 Avoid Mobile Phones</h3>
+                <p>
+                    Do not use your mobile phone while driving.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Safety Tips -->
+    <section id="tips">
+        <h2>Safety Tips</h2>
+
+        <ul>
+            <li>Drive within the speed limit.</li>
+            <li>Never drive under the influence of alcohol.</li>
+            <li>Use indicators before turning.</li>
+            <li>Keep a safe distance from other vehicles.</li>
+            <li>Use pedestrian crossings while crossing roads.</li>
+            <li>Follow traffic signs and road markings.</li>
+        </ul>
+    </section>
+
+    <!-- Emergency -->
+    <section id="emergency">
+        <h2>Emergency Information</h2>
+
+        <div class="emergency-box">
+            <p><strong>🚑 Ambulance:</strong> 108</p>
+            <p><strong>🚓 Police:</strong> 100</p>
+            <p><strong>🚒 Fire:</strong> 101</p>
+            <p><strong>🆘 Emergency:</strong> 112</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Road Safety and Awarness</p>
+        <p>Drive Safe • Follow Rules • Save Lives</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f7;
+    color: #222;
+}
+
+/* Header */
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Hero */
+.hero {
+    background-color: #ffcc00;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Button */
+button {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 25px;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 220px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+/* Tips */
+#tips {
+    background-color: #e8f5e9;
+}
+
+#tips ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+/* Emergency */
+.emergency-box {
+    background-color: #ffe5e5;
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.emergency-box p {
+    margin: 10px;
+    font-size: 18px;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+function showMessage() {
+    alert("Remember: Follow traffic rules, drive carefully and save lives!");
+}
